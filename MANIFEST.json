@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "ksr29i",
+ "files": {
+  "KSR29I_PREREGISTRATION.json": "b98626a6905034e77182d03952373f2e80a15b0fea74a22585c468371d27bbd8",
+  "KSR29I_PILOT.json": "209c016a67f9e0d75f9fadcd7fcef5fd2407e961e74cae01e90ae18635481971",
+  "KSR29I_FREEZE.json": "8df177541d42fc03eed99a75ffdd9a7253cfb46c7c35021e348e76c1296957d8"
+ },
+ "count": 3
+}

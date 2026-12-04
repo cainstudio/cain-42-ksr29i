@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.ksr29i.pilot.v1",
+ "salts": [
+  "ksr29i-pilot-salt-alpha-2026-12-03",
+  "ksr29i-pilot-salt-beta-2026-12-03"
+ ],
+ "worlds_per_salt": 2,
+ "spent": true,
+ "arms": {
+  "FRONT_TRUST": {
+   "final_cumulative_depth3": 0.035,
+   "rejected_on_load": 0.0,
+   "forged_written": 36.0,
+   "charged_total": 1280.0,
+   "no_witness": 0.0
+  },
+  "FRONT_VERIFIED": {
+   "final_cumulative_depth3": 0.1046,
+   "rejected_on_load": 72.0,
+   "forged_written": 36.0,
+   "charged_total": 1280.0,
+   "no_witness": 0.0
+  },
+  "PERSIST_SG": {
+   "final_cumulative_depth3": 0.1069,
+   "rejected_on_load": 0.0,
+   "forged_written": 0.0,
+   "charged_total": 1280.0,
+   "no_witness": 0.0
+  },
+  "POISON_TRUST": {
+   "final_cumulative_depth3": 0.0618,
+   "rejected_on_load": 0.0,
+   "forged_written": 18.0,
+   "charged_total": 1280.0,
+   "no_witness": 0.0
+  },
+  "POISON_VERIFIED": {
+   "final_cumulative_depth3": 0.1026,
+   "rejected_on_load": 36.0,
+   "forged_written": 18.0,
+   "charged_total": 1280.0,
+   "no_witness": 0.0
+  }
+ },
+ "contrasts_mean_sd": {
+  "FV-FT": [
+   0.0696,
+   0.0106
+  ],
+  "SG-FT": [
+   0.0719,
+   0.0244
+  ],
+  "FV-SG": [
+   -0.0024,
+   0.0235
+  ],
+  "PT-FT": [
+   0.0268,
+   0.021
+  ],
+  "PV-PT": [
+   0.0407,
+   0.0172
+  ]
+ }
+}
